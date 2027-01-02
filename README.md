@@ -1,6 +1,6 @@
 # Money Rain
 
-[Скачать Money Rain 8.0.5 для Windows 10 и 11 x64](https://github.com/flemkov/Money-Rain/releases/download/v8.0.5/MoneyRain-8.0.5-Setup.exe) · [Все версии](https://github.com/flemkov/Money-Rain/releases)
+[Скачать Money Rain 9.8 для Windows 10 и 11 x64](https://github.com/flemkov/Money-Rain/releases/download/v9.8/MoneyRain-9.8-Setup.exe) · [Все версии](https://github.com/flemkov/Money-Rain/releases)
 
 В приложении можно считать доход по группам, подключать рабочие чаты Telegram, добавлять собственную музыку и выбирать оформление по времени суток. Нажми на Гуля в левом углу, чтобы увидеть бой с тенью.
 
